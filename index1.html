@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hardware & cooling solution</title>
+  <link rel="icon" href="i2.webp">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<form action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="e9005252-0b30-4e50-bcf0-7f35be3a5794">
+<div class="container">
+  <form id="repairForm">
+    <h2> Thank you for reaching out</h2>
+    <div class="form-group">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Your Name" required>
+    </div>
+    <div class="form-group">
+     <label for="mobile">Mobile Number</label>
+     <input type="text" id="mobile" name="mobile" 
+         pattern="[0-9]{10}" 
+         maxlength="10" 
+         placeholder="Please enter 10-digit mobile number" 
+         required>
+    </div>
+    <div class="form-group">
+      <label for="email">Email ID</label>
+      <input type="email" id="email" name="email" placeholder="Your Email" required>
+    </div>
+    <div class="form-group">
+      <label for="address">Address</label>
+      <textarea id="address" name="address" rows="2" placeholder="Service Address" required></textarea>
+    </div>
+    <div class="form-group">
+      <label>Appliance</label>
+      <select name="appliance" id="appliance" required>
+        <option value="" disabled selected>Select Appliance</option>
+        <option value="AC">AC</option>
+        <option value="Fridge">Fridge</option>
+        <option value="Fridge"> Washing Machine </option>
+        <option value="Fridge">Microwave Oven</option>
+        <option value="Fridge">TV</option>
+                                                                                <!-- <p> add new device</p> -->
+      </select>
+    </div>
+
+    <div class="form-group">
+  <label for="serviceType">Service Type</label>
+  <select name="serviceType" id="serviceType" required>
+    <option value="" disabled selected>Select Service Type</option>
+    <option value="Install">Install</option>
+    <option value="Uninstall">Uninstall</option>
+    <option value="Repair">Repair</option>
+    <option value="Repair">Service</option>
+  </select>
+</div>
+
+<button type="submit" class="btn">Submit Request</button>
+  </form>
+</div>
+<script src="scripte.js"></script>
+
+</form>
+</body>
+</html>
